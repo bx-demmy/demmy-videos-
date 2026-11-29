@@ -30,41 +30,44 @@ Notes:
 - Cadence (updated 2026-11-27): every long video launches with a highlight clip-short from its strongest moment, plus standalone shorts (Sunday plus one more each week).
 - Known imperfections on ep2: scene 6 sway is small; in the long, the block overlaps the counter for the first 0.4 s. The ep2 audio was checked by word counts and track durations only, nobody has listened to it from the agent side.
 
-## 2. Mega archive convention
+## 2. Episodes repo convention (replaces the Mega archive)
 
-Final videos live on the owner's Mega account (login stored in the vault as "Mega login"; never write credentials anywhere).
+Final videos live in the owner's private GitHub repo `bx-demmy/demmy-videos-` (note the trailing hyphen), on branch `main`. Mega is no longer used: no agent logs in to it. Token: vault item "GitHub token - episodes repo", scoped to that repo only; never write it anywhere.
 
 ```
-YaHsalEh_LaW/
+demmy-videos-/
   YYYY-MM-DD_Day_EpX_Topic/        one folder per upload day and episode
     Long/                          final long video, if any
     Short/ or Short_<Name>/        final short(s)
   PRODUCTION_LOG.md                copy of this file, kept at the root
+  README.md
 ```
 
 Rules:
 - Folder name: upload date, three-letter weekday (Mon, Tue, Wed, Thu, Fri, Sat, Sun), episode number, topic. Example: `2026-11-27_Fri_Ep2_Ocean`.
 - Each subfolder holds only the final video. No drafts, no scratch renders.
 - Standalone shorts get their own day folder, for example `2026-11-29_Sun_S1_<Topic>`.
-- Folders are private. Never create a share link unless the owner asks, and share only with him.
-- Mega adds a numeric prefix such as `1-` to uploaded file names; this is harmless.
-- When a new episode or short is finalized, add its folder and update this file in the repo and the copy on Mega.
+- Plain commits, no Releases (the videos are under 2 minutes; each file must stay under 100 MB or GitHub rejects it).
+- The repo is private. Never make it public or add collaborators without the owner's ok.
+- When a new episode or short is finalized, add its folder and update this file in the studio repo and the copy in the episodes repo. After pushing, check each uploaded file's size against the original.
 
 Current archive:
 
 ```
-YaHsalEh_LaW/
-  2026-11-25_Wed_Ep1_Gravity/Short/      demmy_short1_fullstory_9x16_wa
+demmy-videos-/
+  2026-11-25_Wed_Ep1_Gravity/Short/      demmy_short1_fullstory_9x16_wa.mp4
   2026-11-27_Fri_Ep2_Ocean/Long/         ep2_long_FINAL.mp4
   2026-11-27_Fri_Ep2_Ocean/Short_Dive/   ep2_short_FINAL.mp4
   2026-11-29_Sun_Ep3_Moon/Short/         ep3_moon_short_FINAL_9x16.mp4
 ```
 
+History: until 2026-11-29 the archive was on the owner's Mega account (same folder layout). Mega locked the account for a suspicious login (probably our server logins, not confirmed), so it was dropped.
+
 ## 3. Rules for agents working in parallel
 
 1. Before starting, read this file and `docs/STYLE_GUIDE.md`. Take an idea by writing your name or task next to its status so two agents do not build the same thing.
 2. Commit this file together with the work it describes.
-3. Do not publish, share Mega links, or change anything on the owner's accounts without his explicit ok.
+3. Do not publish, share links, or change anything on the owner's accounts without his explicit ok.
 4. Report to Main in Arabic with plain honesty about what is and is not verified.
 
 ## 4. Change history
@@ -85,3 +88,4 @@ YaHsalEh_LaW/
 - 2026-11-29 00:20: `lint` saves and restores the render state around its smoke render, which removed false "covered by something" errors (`af93ce2`).
 - 2026-11-29 00:10: SKILL.md section 10 requires a FULL lint (no --quick) before saying done (`615c65e`).
 - 2026-11-29 06:00: short "what if we do not sleep 3 days" (episodes/sleep_short, 8 scenes, 9:16, spec framework, draft preview only, not published, episode folder not committed).
+- 2026-11-29 21:35: section 2 rewritten: archive moved from Mega to the private episodes repo `bx-demmy/demmy-videos-` (folders, no Releases). Agents no longer log in to Mega.
