@@ -1,0 +1,167 @@
+EPISODE 1 "WHAT IF GRAVITY DISAPPEARED" - VOICE SETTINGS FILE
+Purpose: reproduce this exact narration yourself in Google AI Studio.
+Everything under VERIFIED was copied from the recorded generation commands
+of Nov 24, 2026. Everything under NOT VERIFIED is flagged as such.
+
+============================================================
+1. THE VOICE
+============================================================
+Voice name: Sadachbia
+What it is: a prebuilt Google Gemini TTS voice. Google's own profile for it:
+male, "Lively" - good for charismatic, vivid, energetic storytelling.
+Language: Egyptian Arabic (you write the Arabic script, the model detects it
+automatically - do NOT ask for "Arabic accent in English" or anything like
+that; just paste Arabic text).
+
+============================================================
+2. HOW THE EPISODE WAS ACTUALLY GENERATED (VERIFIED)
+============================================================
+- One SEPARATE request per scene. 8 scenes = 8 separate generations.
+  Never the whole script in one request.
+- Every request used the same voice: Sadachbia.
+- Every request carried ONE style instruction (the "Style" / system
+  instructions field). The style line was DIFFERENT per scene - each one
+  starts with "Energetic Egyptian Arabic storyteller" and then describes
+  that scene's emotion.
+- The scene text (Arabic) went in as the transcript, with English audio
+  tags in angle brackets placed exactly where the effect should happen:
+  <gasp> in scene 1, <laugh> at the end of scenes 2 and 4,
+  <short pause> in scene 7.
+- No speed, pitch, temperature, or seed was set on any request.
+- Output per scene: a WAV file (24 kHz mono, 16-bit PCM). In AI Studio you
+  download each clip after running it.
+
+============================================================
+3. STEPS IN GOOGLE AI STUDIO (NOT VERIFIED - from general knowledge,
+   the interface may differ slightly)
+============================================================
+1. Open https://aistudio.google.com and sign in.
+2. Go to the speech generation / Gemini TTS section (Generate Media ->
+   Speech, or the "TTS" tab, depending on the current layout).
+3. Choose single-speaker mode.
+4. In the speaker/voice dropdown, pick: Sadachbia.
+5. Paste the scene's STYLE line (below) into the style/instructions field.
+6. Paste the scene's TEXT (including the <tags>) into the text field.
+7. Run, listen, and if the take is off, run again - regeneration is normal
+   (see consistency tips, section 6).
+8. Download the WAV for the scene, then move to the next scene.
+Repeat per scene, 1 through 8, in order.
+Free tier note (reported from Google's own forum, Nov 2026): the TTS free
+quota is roughly 3 requests per minute and about 10 requests per day - fine
+for testing, tight for a full episode. Pace your runs.
+
+============================================================
+4. EPISODE 1, SCENE BY SCENE - COPY-PASTE BLOCKS (VERIFIED VERBATIM)
+============================================================
+For each scene: put STYLE into the style/instructions field,
+put TEXT into the transcript field. Voice stays Sadachbia throughout.
+
+----- SCENE 1 -----
+STYLE:
+Energetic Egyptian Arabic storyteller opening a funny science video: casual, morning-lazy at first, then a sudden dramatic turn when gravity vanishes.
+TEXT:
+الساعة سبعة الصبح، وديمي ماشي رايح شغله زي كل يوم، ماسك كوباية الشاي وهو نص نايم. وفجأة <gasp> الجاذبية تختفي. من غير إنذار، ولا حتى رسالة على الواتساب.
+
+----- SCENE 2 -----
+STYLE:
+Energetic Egyptian Arabic storyteller, comedic panic rising: Demmy floats above the buildings yelling that this is not on purpose.
+TEXT:
+أول حاجة حصلت إن رجل ديمي سابت الأرض. وبعد ثانيتين كان فوق العمارات، وبيزعق: يا جماعة، أنا مش عامل كده بمزاجي! <laugh>
+
+----- SCENE 3 -----
+STYLE:
+Energetic Egyptian Arabic storyteller turning serious-but-playful: the scary physics reveal, dramatic and clear.
+TEXT:
+والمصيبة الحقيقية مش إنه بيطير. الأرض بتلف بسرعة حوالي ألف وستمية كيلومتر في الساعة عند خط الاستواء، والجاذبية هي الحاجة الوحيدة اللي ماسكانا. من غيرها، أي حاجة مش متثبتة هتتطلق في الفضا.
+
+----- SCENE 4 -----
+STYLE:
+Energetic Egyptian Arabic storyteller painting an absurd funny picture: amused, vivid, the flying cat moment lands the joke.
+TEXT:
+البحر هيبقى كور ميه ضخمة طايرة في الهوا. العربيات والكراسي والغسالات هتطلع فوق. وقطة الجيران طايرة جنب ديمي، وباصة له كأنه هو السبب. <laugh>
+
+----- SCENE 5 -----
+STYLE:
+Energetic Egyptian Arabic storyteller, ominous but still funny: the air escaping to space, a lightheaded joke at the end.
+TEXT:
+والهوا اللي بنتنفسه؟ الجاذبية هي اللي مخلياه حوالين الأرض. من غيرها، هيبتدي يهرب للفضا، وديمي هيحس إن الدنيا بقت خفيفة أوي. خفيفة زيادة عن اللزوم.
+
+----- SCENE 6 -----
+STYLE:
+Energetic Egyptian Arabic storyteller, cosmic scale drama: Earth leaving orbit, the Sun falling apart, awe mixed with dread.
+TEXT:
+وكمان الأرض نفسها هتبطل تلف حوالين الشمس، وتمشي في خط مستقيم في الضلمة. والشمس؟ دي كمان محتاجة الجاذبية عشان تفضل كورة متماسكة. من غيرها هتتفرد وتتبعثر.
+
+----- SCENE 7 -----
+STYLE:
+Energetic Egyptian Arabic storyteller delivering the dark punchline dryly, with a beat before the tea joke.
+TEXT:
+وبصراحة؟ الحقيقة المرة إننا مش هنعيش يوم كامل. <short pause> الأرض هتتفكك قبل ما ديمي يخلص كوباية الشاي بتاعته.
+
+----- SCENE 8 -----
+STYLE:
+Energetic Egyptian Arabic storyteller, warm relieved wrap-up: grateful hug to the sidewalk, then a friendly call to subscribe and comment.
+TEXT:
+بس الحمد لله، ده كله مجرد سؤال. ديمي رجع واقف على الأرض، وبقى بيحضن الرصيف وبيقول: الحمد لله على الجاذبية. لو عجبتك الحلقة، اشترك، واكتب لنا في التعليقات: يحصل إيه لو إيه الجاية؟
+
+============================================================
+5. TEMPLATE FOR ANY NEW EPISODE (same recipe)
+============================================================
+Voice: Sadachbia (every scene, never changed mid-episode).
+Split the script into scenes of roughly 7-10 seconds each.
+One request per scene.
+Style line pattern per scene:
+  "Energetic Egyptian Arabic storyteller" + comma + the scene's emotion
+  in one short phrase, for example:
+  - "opening a funny science video: casual at first, then a sudden turn."
+  - "comedic panic rising."
+  - "turning serious-but-playful: dramatic and clear."
+  - "warm relieved wrap-up with a friendly call to subscribe."
+Audio tags you can drop into the text, exactly where they should happen
+(always in English, in angle brackets):
+  <gasp> <laugh> <sigh> <breath> <cough> <short pause> <long pause>
+  <whispering> <excited> <curious> <serious> <trying not to laugh>
+Use them SPARSELY - one or two per scene at most. Tags are momentary
+events; the mood of the whole scene belongs in the STYLE line.
+Never put notes or scene numbers inside the text field - everything in
+the text field is read out loud except the tags.
+
+============================================================
+6. CONSISTENCY TIPS
+============================================================
+- Keep the voice and the style lines IDENTICAL between attempts; change
+  only one thing at a time when a take sounds wrong.
+- Generate 2-3 takes per scene and keep the best - that is normal
+  workflow, not a failure.
+- If AI Studio shows a temperature control, set it low for more stable
+  results between runs. (NOT VERIFIED whether the current UI shows it;
+  our tool never set it.)
+- Regenerating one scene never affects the others, because every scene
+  is its own request.
+- Mind the free-tier daily cap (~10 requests/day reported) - a full
+  8-scene episode with retries can exceed it in one day.
+
+============================================================
+7. SECONDARY RECIPE: EPISODE 3 "THE MOON" - CALM VERSION (VERIFIED)
+============================================================
+Same voice (Sadachbia), same one-request-per-scene pattern, WAV output.
+The difference: ONE fixed style line used for ALL scenes, and NO tags
+in the text. The exact style line was:
+"Egyptian Arabic colloquial storyteller for an animated explainer, natural and calm, curious tone, no exaggeration, no long pauses inside the sentence."
+Use the ep1 recipe (section 4-5) for energetic episodes and this single
+calm line for quieter ones.
+
+============================================================
+8. WHAT IS NOT KNOWN (stated plainly, no guessing)
+============================================================
+- The exact model version behind our tool. Our internal guide calls it
+  "Gemini Flash TTS"; the tool does report a model name in its output
+  but it was not recorded for ep1. AI Studio's TTS should be the same
+  family, but the exact version match is unverified.
+- Whether our tool adds any hidden instructions or defaults behind the
+  scenes. The recorded commands show only what is in this file.
+- Whether AI Studio's Style field behaves identically to our tool's
+  instructions parameter. Expect small differences between takes even
+  with identical settings; that is normal for this model.
+- Whether the published ep1 video used these exact WAV files byte for
+  byte (the timings and logic strongly suggest it; not proven).
