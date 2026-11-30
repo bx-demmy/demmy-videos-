@@ -142,17 +142,7 @@ the text field is read out loud except the tags.
   8-scene episode with retries can exceed it in one day.
 
 ============================================================
-7. SECONDARY RECIPE: EPISODE 3 "THE MOON" - CALM VERSION (VERIFIED)
-============================================================
-Same voice (Sadachbia), same one-request-per-scene pattern, WAV output.
-The difference: ONE fixed style line used for ALL scenes, and NO tags
-in the text. The exact style line was:
-"Egyptian Arabic colloquial storyteller for an animated explainer, natural and calm, curious tone, no exaggeration, no long pauses inside the sentence."
-Use the ep1 recipe (section 4-5) for energetic episodes and this single
-calm line for quieter ones.
-
-============================================================
-8. WHAT IS NOT KNOWN (stated plainly, no guessing)
+7. WHAT IS NOT KNOWN (stated plainly, no guessing)
 ============================================================
 - The exact model version behind our tool. Our internal guide calls it
   "Gemini Flash TTS"; the tool does report a model name in its output
