@@ -5,9 +5,9 @@ description: Write scene narration for the "يحصل اي لو" Demmy Studio cha
 
 # Demmy narration: how we write a scene and how we voice it
 
-Based on the first episode (`ep1_gravity`, the bar the owner set), the studio `docs/STYLE_GUIDE.md`, and the ep3 scripts. Exact recorded settings and all 8 ep1 scene blocks, verbatim: `ep1_gravity_voice_settings.txt` (same folder). This file builds no model and runs no tool. You write the text and style lines; a human or the main agent runs the voice generation.
+Based on the first episode (`ep1_gravity`, the bar the owner set) and the studio `docs/STYLE_GUIDE.md`. Only the energetic ep1 style is used. Exact recorded settings and all 8 ep1 scene blocks, verbatim: `ep1_gravity_voice_settings.txt` (same folder). This file builds no model and runs no tool. You write the text and style lines; a human or the main agent runs the voice generation.
 
-Labels: **Rule** = written in `docs/STYLE_GUIDE.md` or the repo `SKILL.md`. **Observed** = what ep1/ep3 scripts actually do (copy it, but it is a pattern, not a written rule). **Verified** = copied from the recorded generation commands of 24 Nov 2026 (ep1) and 27 Nov 2026 (ep3). **Unverified** = said so.
+Labels: **Rule** = written in `docs/STYLE_GUIDE.md` or the repo `SKILL.md`. **Observed** = what the ep1 script actually does (copy it, but it is a pattern, not a written rule). **Verified** = copied from the recorded generation commands of 24 Nov 2026 (ep1). **Unverified** = said so.
 
 ## Voice quick card (read this first, every time)
 
@@ -19,8 +19,7 @@ Labels: **Rule** = written in `docs/STYLE_GUIDE.md` or the repo `SKILL.md`. **Ob
 | Model | Google Gemini Flash TTS, run through our `tools speak` tool. The tool's own guide calls it "Gemini 3.8 Flash TTS". The tool's JSON output has a `model` field that was NOT recorded for ep1, so the exact version is unverified. Record it on the next generation |
 | Language | Egyptian colloquial Arabic in Arabic script (auto-detected) |
 | Requests | One request per scene |
-| Style line, energetic (default, ep1) | One line per scene, always starting `Energetic Egyptian Arabic storyteller`, then the scene's mood (section 7 table) |
-| Style line, calm (ep3 option) | `Egyptian Arabic colloquial storyteller for an animated explainer, natural and calm, curious tone, no exaggeration, no long pauses inside the sentence.` used for ALL scenes, no tags |
+| Style line (energetic, ep1) | One line per scene, always starting `Energetic Egyptian Arabic storyteller`, then the scene's mood (section 7 table) |
 | Tags | `<gasp>` `<laugh>` `<short pause>` are proven. 0 to 2 per scene (section 6) |
 | Parameters | none: no speed, pitch, temperature or seed |
 | Output | WAV 24 kHz mono, `audio/sceneN.wav` |
@@ -38,15 +37,15 @@ If the owner asks for a different voice or style, change it only on his explicit
 
 1. **Egyptian colloquial, spoken.** Write the way a friend tells a story: `ديمي ماشي رايح شغله`, `بمزاجي`, `مش`, `هتتطلق`, `كورة`, `الضلمة`. No formal Arabic, no stiff or AI-sounding phrasing (rule: STYLE_GUIDE section 4, SKILL.md rule 11). Read it aloud in your head; if you would not say it to a friend, rewrite it.
 2. **Short sentences.** Rule: short sentences. Observed in ep1: 4 to 8 sentences per scene, usually 5 to 15 words each. Break a long fact into a statement plus a short follow-up or a question (`والهوا اللي بنتنفسه؟`).
-3. **Numbers the voice reads right** (rule). Write numbers as words when the digits might be misread (ep1: `ألف وستمية كيلومتر في الساعة`). Ep3 used digits for short clean figures (`٣٨٤ ألف كيلومتر`, `٣.٨ سنتيمتر`). Prefer words in the long form.
+3. **Numbers the voice reads right** (rule). Write numbers as words when the digits might be misread (ep1: `ألف وستمية كيلومتر في الساعة`). Prefer words.
 4. **Demmy is the hero.** Facts are told through what happens to him (`ديمي هيحس إن الدنيا بقت خفيفة أوي`), then the science fact. Observed in ep1.
 5. **One idea per scene.** One fact and, at most, one joke. A scene that tries two jokes gets slow and cluttered.
 6. **Nothing but the spoken words** goes in the text field: no scene numbers, labels, notes, speaker names or stage directions. Only tags (section 6).
-7. **Ending lines:** the Arabic call to action is `اشترك واكتب: يحصل إيه لو إيه الجاية؟` (ep3) / `لو عجبتك الحلقة، اشترك، واكتب لنا في التعليقات: يحصل إيه لو إيه الجاية؟` (ep1).
+7. **Ending lines:** the Arabic call to action is `لو عجبتك الحلقة، اشترك، واكتب لنا في التعليقات: يحصل إيه لو إيه الجاية؟` (ep1).
 
 ## 2. Structure: hook, then reveal, then escalate, then land
 
-Observed in ep1 (8 scenes) and ep3 (7 scenes):
+Observed in ep1 (8 scenes):
 
 | Beat | What the scene does | ep1 example |
 |---|---|---|
@@ -57,7 +56,7 @@ Observed in ep1 (8 scenes) and ep3 (7 scenes):
 | Dark punchline | Dry, short, with a beat before the last joke | Scene 7: `الأرض هتتفكك قبل ما ديمي يخلص كوباية الشاي بتاعته` |
 | Relief and wrap-up | It was only a question, Demmy is safe, ask for subscribe and comments | Scene 8 |
 
-Rule for Shorts: the long episode is the master; a Short is consecutive scenes plus a short-only closing line, and must feel standalone (STYLE_GUIDE section 4). Ep3 Short: a question first line, one fact per scene, the CTA last.
+Rule for Shorts: the long episode is the master; a Short is consecutive scenes plus a short-only closing line, and must feel standalone (STYLE_GUIDE section 4).
 
 ## 3. Writing for the picture (where the visual joke and physical logic go)
 
@@ -75,10 +74,8 @@ The animator ties every gag to a spoken word (`word_time(scene, "word")`) and ai
 | Version | Observed words per scene | Observed audio | Notes |
 |---|---|---|---|
 | ep1 energetic (8 scenes) | 17 to 33 words (about 2 words per second including pauses and laughs) | 8.1 to 15.6 s per scene, about 100 s total | Long-form pace, room for tags |
-| ep3 calm Short (7 scenes) | about 13 to 20 words | 5.7 to 7.8 s per scene | One fact per scene |
-| ep3 calm long (7 scenes) | not measured | 8.1 to 10.9 s | |
 
-Target (observed, not a written rule): 7 to 16 s per scene for a long episode, 5 to 8 s per scene for a Short. Check the real duration after generation; the pacing of the video follows the audio, so a scene longer than 16 s needs splitting.
+Target (observed in ep1, not a written rule): 8 to 16 s per scene. For a Short keep scenes at the short end; there is no measured Short target (unverified). Check the real duration after generation; the pacing of the video follows the audio, so a scene longer than 16 s needs splitting.
 
 ## 5. Fixed voice settings (verified for ep1)
 | Setting | Value |
@@ -165,15 +162,7 @@ STYLE: Energetic Egyptian Arabic storyteller, comedic panic rising: Demmy floats
 TEXT: أول حاجة حصلت إن رجل ديمي سابت الأرض. وبعد ثانيتين كان فوق العمارات، وبيزعق: يا جماعة، أنا مش عامل كده بمزاجي! <laugh>
 
 The other ep1 scenes (3, 5, 6, 8) are in `ep1_gravity_voice_settings.txt`.
- (secondary, ep3 "Moon", verified)
-
-For quieter episodes: ONE fixed style line for all scenes, and no tags:
-
-`Egyptian Arabic colloquial storyteller for an animated explainer, natural and calm, curious tone, no exaggeration, no long pauses inside the sentence.`
-
-Same voice, same one-request-per-scene, same WAV output. Do not mix it with the energetic recipe in one episode unless the owner asks.
-
-## 10. What you hand over
+## 9. What you hand over
 
 For each scene give the human, in order: scene number, the style line, the text with tags. Example block:
 
@@ -187,10 +176,10 @@ Then the audio comes back as `audio/scene1.wav` ... `sceneN.wav`; run `python ru
 
 Consistency (partly unverified): keep the voice and style lines identical between takes and change one thing at a time; generating 2 to 3 takes per scene and keeping the best is normal; regenerating one scene does not affect the others. A low temperature may help if the interface offers one (our tool never set it). Free-tier limits were reported as roughly 3 requests a minute and about 10 a day (unverified, from a forum).
 
-## 11. Unverified (do not state these as facts)
+## 10. Unverified (do not state these as facts)
 
 - The exact model version behind the generation tool, and whether it adds hidden instructions.
 - That AI Studio's Style field behaves exactly like the tool's instructions parameter.
 - How the tags other than `<gasp>`, `<laugh>` and `<short pause>` sound in Egyptian Arabic: they are listed in the internal speaking guide, never used in an episode.
-- The words-per-second and seconds-per-scene targets: measured from ep1 and ep3, not a written rule.
+- The words-per-second and seconds-per-scene targets: measured from ep1, not a written rule.
 - Whether the published ep1 video used exactly the recorded WAV files.
