@@ -18,6 +18,7 @@ Labels: **Rule** = written in `docs/STYLE_GUIDE.md` or the repo `SKILL.md`. **Ob
 | Voice name | **Sadachbia** (Google Gemini prebuilt voice, male, "Lively"). Always. Never changed mid-episode |
 | Model | Google Gemini Flash TTS, run through our `tools speak` tool. The tool's own guide calls it "Gemini 3.8 Flash TTS". The tool's JSON output has a `model` field that was NOT recorded for ep1, so the exact version is unverified. Record it on the next generation |
 | Language | Egyptian colloquial Arabic in Arabic script (auto-detected) |
+| Scene limit | **HARD RULE: an episode never has more than 8 scenes** (owner rule, ep1 at 8 is the largest so far). Write 8 or fewer. If the story needs more, merge or cut scenes, never add a ninth |
 | Requests | One request per scene |
 | Style line (energetic, ep1) | One line per scene, always starting `Energetic Egyptian Arabic storyteller`, then the scene's mood (section 7 table) |
 | Tags | `<gasp>` `<laugh>` `<short pause>` are proven. 0 to 2 per scene (section 6) |
@@ -29,12 +30,14 @@ If the owner asks for a different voice or style, change it only on his explicit
 
 ## 0. Read first
 
+- **Never more than 8 scenes in one episode.**
 - Never publish anything. Narration is one input of the episode; the rest is in the repo `SKILL.md`.
 - Do not invent facts (rule). Keep source URLs for every number, to report to the owner.
 - Every episode has its own story and jokes (rule 13). Ep1's scenes below are examples of HOW, not text to reuse.
 
 ## 1. How we write the scene text
 
+0. **Hard rule: never more than 8 scenes per episode** (owner rule, 30 Nov 2026). Plan the beats first (section 2) and fit them into 8 scenes at most. This applies to long episodes, Shorts and clips. When the idea needs more, merge related beats into one scene or drop the weakest, and tell the owner.
 1. **Egyptian colloquial, spoken.** Write the way a friend tells a story: `ديمي ماشي رايح شغله`, `بمزاجي`, `مش`, `هتتطلق`, `كورة`, `الضلمة`. No formal Arabic, no stiff or AI-sounding phrasing (rule: STYLE_GUIDE section 4, SKILL.md rule 11). Read it aloud in your head; if you would not say it to a friend, rewrite it.
 2. **Short sentences.** Rule: short sentences. Observed in ep1: 4 to 8 sentences per scene, usually 5 to 15 words each. Break a long fact into a statement plus a short follow-up or a question (`والهوا اللي بنتنفسه؟`).
 3. **Numbers the voice reads right** (rule). Write numbers as words when the digits might be misread (ep1: `ألف وستمية كيلومتر في الساعة`). Prefer words.
