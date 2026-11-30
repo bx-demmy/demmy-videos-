@@ -9,6 +9,25 @@ Based on the first episode (`ep1_gravity`, the bar the owner set), the studio `d
 
 Labels: **Rule** = written in `docs/STYLE_GUIDE.md` or the repo `SKILL.md`. **Observed** = what ep1/ep3 scripts actually do (copy it, but it is a pattern, not a written rule). **Verified** = copied from the recorded generation commands of 24 Nov 2026 (ep1) and 27 Nov 2026 (ep3). **Unverified** = said so.
 
+## Voice quick card (read this first, every time)
+
+**All voice work for this channel MUST follow this skill.** Do not improvise a different voice, model or style.
+
+| Item | Value |
+|---|---|
+| Voice name | **Sadachbia** (Google Gemini prebuilt voice, male, "Lively"). Always. Never changed mid-episode |
+| Model | Google Gemini Flash TTS, run through our `tools speak` tool. The tool's own guide calls it "Gemini 3.8 Flash TTS". The tool's JSON output has a `model` field that was NOT recorded for ep1, so the exact version is unverified. Record it on the next generation |
+| Language | Egyptian colloquial Arabic in Arabic script (auto-detected) |
+| Requests | One request per scene |
+| Style line, energetic (default, ep1) | One line per scene, always starting `Energetic Egyptian Arabic storyteller`, then the scene's mood (section 7 table) |
+| Style line, calm (ep3 option) | `Egyptian Arabic colloquial storyteller for an animated explainer, natural and calm, curious tone, no exaggeration, no long pauses inside the sentence.` used for ALL scenes, no tags |
+| Tags | `<gasp>` `<laugh>` `<short pause>` are proven. 0 to 2 per scene (section 6) |
+| Parameters | none: no speed, pitch, temperature or seed |
+| Output | WAV 24 kHz mono, `audio/sceneN.wav` |
+| Command shape (verified, ep1) | `tools speak --voice Sadachbia --json --instructions "<style line>" --text-stdin` with the scene text on stdin |
+
+If the owner asks for a different voice or style, change it only on his explicit say-so and record the change here.
+
 ## 0. Read first
 
 - Never publish anything. Narration is one input of the episode; the rest is in the repo `SKILL.md`.
