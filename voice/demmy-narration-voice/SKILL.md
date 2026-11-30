@@ -18,7 +18,7 @@ Labels: **Rule** = written in `docs/STYLE_GUIDE.md` or the repo `SKILL.md`. **Ob
 | Voice name | **Sadachbia** (Google Gemini prebuilt voice, male, "Lively"). Always. Never changed mid-episode |
 | Model | Google Gemini Flash TTS, run through our `tools speak` tool. The tool's own guide calls it "Gemini 3.8 Flash TTS". The tool's JSON output has a `model` field that was NOT recorded for ep1, so the exact version is unverified. Record it on the next generation |
 | Language | Egyptian colloquial Arabic in Arabic script (auto-detected) |
-| Scene limit | **HARD RULE: an episode never has more than 6 scenes** (owner rule, 30 Nov 2026; this replaced an earlier limit of 8). Write 6 or fewer. If the story needs more, merge or cut scenes, never add a seventh. (ep1 has 8 scenes and was made before this rule; it stays as the style model, not as the scene count) |
+| Length limits | **HARD RULES (owner, 30 Nov 2026):** a long episode has up to 8 or 9 scenes. A Short must NOT exceed 45 seconds in total; its scene count follows from that, there is no fixed scene number for Shorts. Check the real total audio duration after generation and cut text if it goes over |
 | Requests | One request per scene |
 | Style line (energetic, ep1) | One line per scene, always starting `Energetic Egyptian Arabic storyteller`, then the scene's mood (section 7 table) |
 | Tags | `<gasp>` `<laugh>` `<short pause>` are proven. 0 to 2 per scene (section 6) |
@@ -30,14 +30,14 @@ If the owner asks for a different voice or style, change it only on his explicit
 
 ## 0. Read first
 
-- **Never more than 6 scenes in one episode.**
+- **Long episode: up to 8 or 9 scenes. Short: never over 45 seconds total.**
 - Never publish anything. Narration is one input of the episode; the rest is in the repo `SKILL.md`.
 - Do not invent facts (rule). Keep source URLs for every number, to report to the owner.
 - Every episode has its own story and jokes (rule 13). Ep1's scenes below are examples of HOW, not text to reuse.
 
 ## 1. How we write the scene text
 
-0. **Hard rule: never more than 6 scenes per episode** (owner rule, 30 Nov 2026). Plan the beats first (section 2) and fit them into 6 scenes at most; merge beats (for example the punchline and the wrap-up, or two escalation steps) rather than adding scenes. This applies to long episodes, Shorts and clips. When the idea needs more, merge related beats into one scene or drop the weakest, and tell the owner.
+0. **Hard rules on length (owner, 30 Nov 2026).** Long episode: up to 8 or 9 scenes. Short: total narration must not exceed 45 seconds, and the number of scenes follows from that (do not fix a scene count). Plan the beats first (section 2), then fit them: for a Short, merge or cut beats until the estimated total is under 45 s (about 2 words per second at the ep1 pace, so roughly 90 words at most, an estimate from ep1), then confirm with the real audio length.
 1. **Egyptian colloquial, spoken.** Write the way a friend tells a story: `ديمي ماشي رايح شغله`, `بمزاجي`, `مش`, `هتتطلق`, `كورة`, `الضلمة`. No formal Arabic, no stiff or AI-sounding phrasing (rule: STYLE_GUIDE section 4, SKILL.md rule 11). Read it aloud in your head; if you would not say it to a friend, rewrite it.
 2. **Short sentences.** Rule: short sentences. Observed in ep1: 4 to 8 sentences per scene, usually 5 to 15 words each. Break a long fact into a statement plus a short follow-up or a question (`والهوا اللي بنتنفسه؟`).
 3. **Numbers the voice reads right** (rule). Write numbers as words when the digits might be misread (ep1: `ألف وستمية كيلومتر في الساعة`). Prefer words.
@@ -78,7 +78,7 @@ The animator ties every gag to a spoken word (`word_time(scene, "word")`) and ai
 |---|---|---|---|
 | ep1 energetic (8 scenes) | 17 to 33 words (about 2 words per second including pauses and laughs) | 8.1 to 15.6 s per scene, about 100 s total | Long-form pace, room for tags |
 
-Target (observed in ep1, not a written rule): 8 to 16 s per scene. For a Short keep scenes at the short end; there is no measured Short target (unverified). Check the real duration after generation; the pacing of the video follows the audio, so a scene longer than 16 s needs splitting.
+Target (observed in ep1, not a written rule): 8 to 16 s per scene. For a Short the limit is the 45 s total (a hard rule), so scenes there must be shorter or fewer; add up the scene durations after generation.
 
 ## 5. Fixed voice settings (verified for ep1)
 | Setting | Value |
