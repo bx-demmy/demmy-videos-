@@ -64,6 +64,8 @@ demmy-videos-/
   2026-12-01_Tue_Ep4_Sleep/Short/         ep4_sleep_short_FINAL_9x16.mp4
   2026-12-04_Fri_Ep5_Day48/Long/          ep5_day48_FINAL_16x9.mp4
   2026-12-04_Fri_Ep5_Day48/Short/         ep5_day48_FINAL_9x16.mp4
+  2026-12-09_Wed_Ep6_Electricity/Short/   ep6_electricity_FINAL_9x16.mp4, ep6_electricity_cover_9x16.png
+  2026-12-09_Wed_Ep6_Electricity/         ep6_electricity_script.md
 ```
 
 History: until 2026-11-29 the archive was on the owner's Mega account (same folder layout). Mega locked the account for a suspicious login (probably our server logins, not confirmed), so it was dropped.
@@ -95,3 +97,5 @@ History: until 2026-11-29 the archive was on the owner's Mega account (same fold
 - 2026-11-29 06:00: short "what if we do not sleep 3 days" (episodes/sleep_short, 8 scenes, 9:16, spec framework, draft preview only, not published, episode folder not committed).
 - 2026-11-29 21:35: section 2 rewritten: archive moved from Mega to the private episodes repo `bx-demmy/demmy-videos-` (folders, no Releases). Agents no longer log in to Mega.
 - 2026-12-05 18:17: Ep5 Day48 both files replaced with the ground-line fix. Every 9:16 background now puts its own horizon at 0.59 of the frame height (spec `floor_override`; city_ground, wall_calendar, day_night_clock_split_plant), so Demmy and his shadow stand on the ground line at y=1141 of 1920 and the caption band (starts 1253) no longer crosses his legs. The 16:9 keeps its registered floors and is re-rendered with the same code. 9:16 16,842,813 bytes, 16:9 8,515,230 bytes, both 72.006 s, 30 fps. Nothing was published by an agent.
+
+- 2026-12-09 21:38: Ep6 "يحصل إيه لو الكهربا قطعت" archived as he uploaded it: the 9:16 Short (4,329,492 bytes), the cover that went with it (461,025 bytes) and the script. Folder `2026-12-09_Wed_Ep6_Electricity`, no Release. Nothing was published by an agent; he uploaded the Short and the cover himself.
